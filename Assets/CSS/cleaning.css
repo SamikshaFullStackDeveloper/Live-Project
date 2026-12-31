@@ -219,8 +219,8 @@
 
       .nav-tabs a:hover,
       .nav-tabs a.active {
-        color: #e67e22;
-        border-bottom-color: #e67e22;
+        color:  #2c3e50;
+        border-bottom-color:  #2c3e50;
       }
  
 
@@ -272,7 +272,7 @@
       }
 
       .section-header {
-        background: linear-gradient(135deg, #e67e22, #d35400);
+        background: linear-gradient(135deg, #2c3e50,  #2c3e50);
         color: white;
         padding: 25px;
         font-size: 1.8em;

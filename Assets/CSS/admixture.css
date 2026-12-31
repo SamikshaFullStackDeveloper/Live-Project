@@ -222,8 +222,8 @@
 
       .nav-tabs a:hover,
       .nav-tabs a.active {
-        color: #e67e22;
-        border-bottom-color: #e67e22;
+        color:  #2c3e50;
+        border-bottom-color:  #2c3e50;
       }
 
       #select-lang {
@@ -264,7 +264,7 @@
         margin-bottom: 60px;
         background: white;
         border-radius: 10px;
-        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        box-shadow: 0 5px 20px  #2c3e50;
         overflow: hidden;
         transition: transform 0.3s ease;
       }
@@ -273,7 +273,7 @@
         transform: translateY(-5px);
       }
       .section-header {
-        background: linear-gradient(135deg, #e67e22, #d35400);
+        background: linear-gradient(135deg, #2c3e50);
         color: white;
         padding: 25px;
         font-size: 1.8em;
